@@ -1,0 +1,10 @@
+title       = "linuxdo"
+baseURL     = "https://linuxdo-cli-cli.tamnd.com/"
+description = "Browse linux.do Discourse community topics"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/linuxdo-cli-cli"
