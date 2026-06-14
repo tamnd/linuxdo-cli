@@ -1,4 +1,4 @@
-// Command linuxdo is a single-binary command line for linuxdo-cli.
+// Command linuxdo is a single-binary CLI for linux.do Discourse community topics.
 package main
 
 import (
@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	"github.com/charmbracelet/fang"
-	"github.com/tamnd/linuxdo-cli-cli/cli"
+	"github.com/tamnd/linuxdo-cli/cli"
 )
 
 func main() {
