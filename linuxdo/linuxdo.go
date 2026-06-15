@@ -16,6 +16,9 @@ import (
 	"time"
 )
 
+// Host is the hostname this client talks to.
+const Host = "linux.do"
+
 // DefaultUserAgent identifies the client to linux.do.
 const DefaultUserAgent = "linuxdo/dev (+https://github.com/tamnd/linuxdo-cli)"
 
